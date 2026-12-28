@@ -43,8 +43,10 @@ uvicorn main:app --reload
 ```
 
 Open your browser and navigate to:
-- `http://127.0.0.1:8000/` (Home)
-- `http://127.0.0.1:8000/campaign-analysis` (Tabular response)
+- `http://127.0.0.1:8000/` (Interactive Visual Dashboard for browsers; JSON overview for API clients)
+- `http://127.0.0.1:8000/campaign-analysis` (Tabular HTML report; append `?format=json` for JSON)
+- `http://127.0.0.1:8000/api/campaign-analysis` (Direct JSON segmentation data)
+- `http://127.0.0.1:8000/api/filter-segment` (Live multi-segment cohort filter)
 - `http://127.0.0.1:8000/docs` (FastAPI Swagger UI)
 
 ---
